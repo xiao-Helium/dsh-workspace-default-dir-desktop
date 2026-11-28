@@ -2,7 +2,7 @@
 
 > **Fork note:** This is the community fork with Windows desktop support. Install `dsh-workspace-default-dir-desktop` (or the fork's GitHub URL), not the upstream package. The [English README](README.md) is authoritative and may be newer; the upstream project is [dragan2023/dsh-workspace-default-dir](https://github.com/dragan2023/dsh-workspace-default-dir).
 
-[English](README.md) · [中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Русский](README.ru.md)
+[中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Русский](README.ru.md)
 ![Tarjeta de configuración](assets/settings-card.png)
 Haz que el selector de directorio del espacio de trabajo de dsh ("Añadir espacio de trabajo → Seleccionar directorio del espacio de trabajo") se abra en un directorio **que tú elijas** — por ejemplo `E:\python_project` — en lugar del directorio de usuario de Windows.
 
