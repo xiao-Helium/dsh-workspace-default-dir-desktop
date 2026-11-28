@@ -1,4 +1,6 @@
-# dsh-workspace-default-dir
+# dsh-workspace-default-dir-desktop
+
+> **Fork note:** This is the community fork with Windows desktop support. Install `dsh-workspace-default-dir-desktop` (or the fork's GitHub URL), not the upstream package. The [English README](README.md) is authoritative and may be newer; the upstream project is [dragan2023/dsh-workspace-default-dir](https://github.com/dragan2023/dsh-workspace-default-dir).
 
 [English](README.md) · [中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Русский](README.ru.md)
 ![Tarjeta de configuración](assets/settings-card.png)
@@ -10,10 +12,10 @@ Elige una de las tres formas siguientes y reinicia `dsh web`:
 
 ```powershell
 # 1) Paquete npm (cuando se publique en npm)
-dsh plugin --profile web add dsh-workspace-default-dir
+dsh plugin --profile web add dsh-workspace-default-dir-desktop
 
 # 2) Repositorio de GitHub (incluye lib/ precompilado, sin compilación local)
-dsh plugin --profile web add https://github.com/dragan2023/dsh-workspace-default-dir
+dsh plugin --profile web add https://github.com/xiao-Helium/dsh-workspace-default-dir-desktop
 
 # 3) Directorio local (desarrollo / autoalojado)
 dsh plugin --profile web add D:\path\to\dsh-workspace-default-dir

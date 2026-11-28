@@ -1,7 +1,7 @@
 {
-  "name": "dsh-workspace-default-dir",
-  "version": "0.2.2",
-  "description": "Set the default initial directory of dsh's workspace directory picker (native + browse backends), with a GUI settings card. 设置 dsh「添加工作区」目录选择器的默认初始目录（含 GUI 设置卡片）。",
+  "name": "dsh-workspace-default-dir-desktop",
+  "version": "1.0.0",
+  "description": "Fork of dsh-workspace-default-dir with Windows desktop (Electron) support: set the default initial directory of dsh's workspace directory picker (native, browse, and desktop), with a GUI settings card. 设置 dsh 工作区目录选择器的默认初始目录。",
   "type": "module",
   "main": "lib/index.js",
   "types": "lib/types/index.d.ts",
@@ -36,14 +36,27 @@
   "scripts": {
     "build": "tsc -p tsconfig.build.json && tsdown",
     "bundle": "tsdown",
-    "test": "node --test test/patches.test.js test/desktop.test.js test/plugin-ctx.test.mjs"
+    "test": "node --test test/patches.test.js test/desktop.test.js test/plugin-ctx.test.mjs",
+    "pack:check": "npm pack --dry-run",
+    "prepublishOnly": "npm test"
   },
   "keywords": [
     "dsh",
     "deepseek-harness",
     "workspace",
     "directory-picker",
-    "plugin"
+    "desktop",
+    "electron",
+    "windows",
+    "plugin",
+    "fork"
+  ],
+  "author": "Helium (https://github.com/xiao-Helium)",
+  "contributors": [
+    {
+      "name": "dragan2023",
+      "url": "https://github.com/dragan2023"
+    }
   ],
   "license": "MIT",
   "engines": {
@@ -51,7 +64,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/dragan2023/dsh-workspace-default-dir.git"
+    "url": "git+https://github.com/xiao-Helium/dsh-workspace-default-dir-desktop.git"
+  },
+  "homepage": "https://github.com/xiao-Helium/dsh-workspace-default-dir-desktop#readme",
+  "bugs": {
+    "url": "https://github.com/xiao-Helium/dsh-workspace-default-dir-desktop/issues"
+  },
+  "publishConfig": {
+    "access": "public"
   },
   "peerDependencies": {
     "react": "^18.2.0"
@@ -77,9 +97,10 @@
     "bin",
     "src",
     "assets",
+    "docs",
     "cordis.patch.yml",
     "README*",
     "LICENSE",
-    "docs"
+    "CHANGELOG.md"
   ]
 }

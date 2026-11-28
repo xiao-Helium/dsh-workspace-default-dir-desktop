@@ -1,4 +1,6 @@
-# dsh-workspace-default-dir
+# dsh-workspace-default-dir-desktop
+
+> **Fork note:** This is the community fork with Windows desktop support. Install `dsh-workspace-default-dir-desktop` (or the fork's GitHub URL), not the upstream package. The [English README](README.md) is authoritative and may be newer; the upstream project is [dragan2023/dsh-workspace-default-dir](https://github.com/dragan2023/dsh-workspace-default-dir).
 
 [English](README.md) · [中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Русский](README.ru.md)
 ![설정 카드](assets/settings-card.png)
@@ -10,10 +12,10 @@ dsh(DeepSeek Harness)의 「작업영역 추가 → 작업영역 디렉터리 �
 
 ```powershell
 # 1) npm 패키지 (npm 공개 시)
-dsh plugin --profile web add dsh-workspace-default-dir
+dsh plugin --profile web add dsh-workspace-default-dir-desktop
 
 # 2) GitHub 저장소 (빌드된 lib/ 포함, 로컬 빌드 불필요)
-dsh plugin --profile web add https://github.com/dragan2023/dsh-workspace-default-dir
+dsh plugin --profile web add https://github.com/xiao-Helium/dsh-workspace-default-dir-desktop
 
 # 3) 로컬 디렉터리 (개발/자체 호스팅)
 dsh plugin --profile web add D:\path\to\dsh-workspace-default-dir
