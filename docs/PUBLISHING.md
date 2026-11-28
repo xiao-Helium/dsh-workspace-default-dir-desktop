@@ -52,9 +52,10 @@ and that only one of upstream/fork should be installed.
 
 ## CI publishing
 
-`.github/workflows/release.yml` publishes on any `v*` tag. Add a repository secret named `NPM_TOKEN`
-with an npm automation token. `--provenance` is enabled, so the repository must be public and the
-workflow needs `id-token: write` (already set). Remove `--provenance` if provenance cannot be used.
+`.github/workflows/release.yml` is manual. Add a repository secret named `NPM_TOKEN` with an npm
+automation token, then go to Actions → Release → Run workflow and check `publish`. Tag pushes do not
+publish automatically. `--provenance` is enabled, so the repository must be public and the workflow
+needs `id-token: write` (already set). Remove `--provenance` if provenance cannot be used.
 
 ## Versioning
 

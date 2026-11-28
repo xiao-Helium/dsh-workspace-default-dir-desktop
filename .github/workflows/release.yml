@@ -1,10 +1,12 @@
 name: Release
 
 on:
-  push:
-    tags:
-      - "v*"
   workflow_dispatch:
+    inputs:
+      publish:
+        description: "Publish to npm (requires the NPM_TOKEN repository secret)"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -12,6 +14,7 @@ permissions:
 
 jobs:
   publish:
+    if: inputs.publish
     runs-on: ubuntu-latest
     env:
       NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
@@ -28,6 +31,6 @@ jobs:
         run: |
           if [ -z "${NODE_AUTH_TOKEN}" ]; then
             echo "NPM_TOKEN is not configured; skipping npm publish."
-            exit 0
+            exit 1
           fi
           npm publish --access public --provenance
