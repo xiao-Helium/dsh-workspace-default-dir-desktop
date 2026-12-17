@@ -4,7 +4,7 @@ Repository: `https://github.com/xiao-Helium/dsh-workspace-default-dir-desktop`
 
 The local repository is prepared with three branches:
 
-- `release` — the independent package (`dsh-workspace-default-dir-desktop` 1.0.0); **make this the default branch**
+- `release` — the independent package (`dsh-workspace-default-dir-desktop` 1.0.1); **make this the default branch**
 - `main` — upstream `0.2.2` snapshot, used as the base for the PR branch
 - `fix/desktop-picker` — functional desktop + DSH 0.2.2-rc.5 fixes only (PR material)
 
@@ -29,11 +29,11 @@ Then open the repository settings and set `release` as the default branch.
 ## 3. Tag and release
 
 ```powershell
-git tag v1.0.0
-git push origin v1.0.0
+git tag v1.0.1
+git push origin v1.0.1
 ```
 
-Then create a GitHub release for `v1.0.0` (web UI or `gh release create v1.0.0 --generate-notes`).
+Then create a GitHub release for `v1.0.1` (web UI or `gh release create v1.0.1 --generate-notes`).
 Mention the upstream base `0.2.2`, the Windows desktop fix, and that only one of upstream/fork
 should be installed.
 

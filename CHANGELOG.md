@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1 — 2026-12-18
+
+- Fix the browser client registration id to match the renamed package
+  `dsh-workspace-default-dir-desktop`, restoring compatibility with DSH 0.3.
+
 ## 1.0.0 — 2026-11-28
 
 First independent release, forked from

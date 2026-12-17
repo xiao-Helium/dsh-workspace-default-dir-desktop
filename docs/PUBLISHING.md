@@ -7,7 +7,7 @@ This package is published to npm as `dsh-workspace-default-dir-desktop` and mirr
 
 - An npm account with permission to publish the package name.
 - `npm login` on the machine doing the first publish (or `NPM_TOKEN` in CI).
-- The intended version is `1.0.0`; update `package.json` and `CHANGELOG.md` before each release.
+- The intended version is `1.0.1`; update `package.json` and `CHANGELOG.md` before each release.
 
 ## Preflight
 
@@ -42,9 +42,9 @@ npm view dsh-workspace-default-dir-desktop dist.tarball
 ## Tag and GitHub release
 
 ```powershell
-git tag v1.0.0
+git tag v1.0.1
 git push origin release --tags
-gh release create v1.0.0 --generate-notes
+gh release create v1.0.1 --generate-notes
 ```
 
 The release page should mention: the upstream base (`0.2.2`), the desktop fix, the restart requirement,

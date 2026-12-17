@@ -1,6 +1,6 @@
 {
   "name": "dsh-workspace-default-dir-desktop",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Fork of dsh-workspace-default-dir with Windows desktop (Electron) support: set the default initial directory of dsh's workspace directory picker (native, browse, and desktop), with a GUI settings card. 设置 dsh 工作区目录选择器的默认初始目录。",
   "type": "module",
   "main": "lib/index.js",
